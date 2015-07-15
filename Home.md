@@ -53,18 +53,18 @@ The player's goal is to send all metro trains from one metro station to another 
 
 ## MVP Milestones
 ### Week 1 (8/7 - 7/12/2015)
-* Implement platformer physics
-  * Add gravity to all entities/objects
- 
-* Control scheme for player
+* Game design document
 
 ### Week 2 (7/13 - 7/19/2015) - _finishing a playable build_
-* Implement keys and gates
-* Rewind implementation -- get started on this ASAP!!
-  * Start implementing objects immune to rewind
+* GDC
+* Paper prototyping
+* Choose core Mechanics
+* Basic code of first level
+*snapshot of the basic design
+ 
 
 ### Week 3 (7/20 - 7/26/2015)
-* Finish and polish rewind implementation
+
 * Level design -- playtest often!!
 * Save user data 
 
