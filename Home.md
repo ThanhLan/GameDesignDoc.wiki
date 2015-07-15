@@ -2,40 +2,39 @@
 
 ## Game Design
 ### Objective
- Brain teaser. 
-game puzzle
+ Puzzle game.
 
- Get each metro train to the right station in the least amount of time.
- Create the most efficient metro system.
+
+ There are starting and ending subway stations. Every  metro train has an assigned colour and an assigned destination. 
+ There are intermediate subway stations and some of them links different subway lines.
+The player's goal is to send all metro trains from one metro station to another and decide how to create the most efficient subway system 
+
 
 
 ### Gameplay Mechanics
 
  The player taps on the trains and swipes on the screen to describe the train direction toward the arrival station.  
+ The player taps on the subway stations that link different metro lines and decide the order in which metro trains move on so that all the metro trains reach their destination as fast as possible.
 
- This is a single player game; check solution if unable to solve; given time to solve the problem.
-
- When successful, the player taps and moves on to the next level. If not, the player has the option to start again . 
-
+ 
 ### Level Design
  
- The player moves on another level horizontally as swiping controls are enabled
+ There is a single puzzle that becomes more difficult as levels increase 
 
-Levels should be focused around a single puzzle that either introduces a new mechanic.
 
 
 ## Technical
 ### Scenes
-* Main Menu (needs continue button to avoid level select when possible)
+* Main Menu 
 * Level Select
 * Gameplay
 
 ### Controls/Input
-* Swipe based controls
-  * Swipe left/right to move left/right
   
+  * Swipe left/right to move left/right
+  * Taps on train / speed level 
   * When player wins : Tap to decide on which quiz to move on 
-  * When player loses : Tap to decide to go back to the previous level
+  * When player loses : Tap to decide to choose another puzzle or retry
   
   
 
