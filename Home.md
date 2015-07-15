@@ -9,6 +9,13 @@
  There are intermediate subway stations and some of them links different subway lines.
 The player's goal is to send all metro trains from one metro station to another and decide how to create the most efficient subway system 
 
+colour matching game
+
+create drawingnto see if it's to difficult with the intermediate station
+ paper design
+
+example
+
 
 
 ### Gameplay Mechanics
