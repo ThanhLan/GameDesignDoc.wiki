@@ -3,7 +3,11 @@
 ## Game Design
 ### Objective
  Puzzle game.
-
+ 2D top down train driving game
+ tile-based game
+ puzzle game
+ color matching
+ 
 
  There are starting and ending subway stations. Every  metro train has an assigned colour and an assigned destination. 
  There are intermediate subway stations and some of them links different subway lines.
@@ -22,6 +26,14 @@ example
 
  The player taps on the trains and swipes on the screen to describe the train direction toward the arrival station.  
  The player taps on the subway stations that link different metro lines and decide the order in which metro trains move on so that all the metro trains reach their destination as fast as possible.
+
+ -  static background
+ -  train = dynamic body
+ - train moves to A to B
+ - movement logic
+ - respond to user's touch
+ - drawing the railway lines
+ - collision handling
 
  
 ### Level Design
@@ -66,16 +78,22 @@ example
 * GDC
 * Paper prototyping
 * Choose core Mechanics
-* Basic code of first level
+
 *snapshot of the basic design
  
 
 ### Week 3 (7/20 - 7/26/2015)
 
+* Basic code of first level
 * Level design -- playtest often!!
 * Save user data 
 
 ### Week 4 (7/27 - 8/2/2015) - _finishing core gameplay_
+* Create basic level
+* Start Menu
+* Game over
+* Finish Menu
+* Polish Animation - Sound effects
 * Refine levels -- playtest even more often!!
 * Refine control scheme
 
